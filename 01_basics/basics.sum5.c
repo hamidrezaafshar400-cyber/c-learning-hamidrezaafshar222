@@ -32,3 +32,4 @@ int main() {
     printf("The sum is: %.2f\n", sum); 
 
     return 0;
+}
